@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boutique Moderne</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Icônes Bootstrap (panier, étoile, etc.) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts : Cormorant Garamond (titres) + Jost (corps de texte) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <!-- ── BARRE DE NAVIGATION ──
+         navbar-expand-lg : s'affiche en menu hamburger sous 992px
+         sticky-top       : reste fixe lors du défilement
+    -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light bg-light sticky-top"
+        id="navbar"
+      >
+        <div class="container">
+          <a class="navbar-brand" href="#">
+            <span class="brand-icon">✦</span> Maison Dorée
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu-principal"
+            aria-controls="menu-principal"
+            aria-expanded="false"
+            aria-label="Ouvrir le menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu-principal">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+              <li class="nav-item">
+                <a class="nav-link" href="#accueil">Accueil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#produits">Produits</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-panier" href="#">
+                  <i class="bi bi-bag"></i>
+                  <span class="badge-panier">0</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="hero text-center text-white">
+          <h1>L'art du <br /><em>raffinement</em></h1>
+          <p>Des objets pensés pour durer, choisis pour leur caractère.</p>
+          <a href="#produits" class="btn btn-hero"
+            >Découvrir la collection <i class="bi bi-arrow-down ms-2"></i
+          ></a>
+        </div>
+      </section>
+    </header>
+
+    <!--  PRODUITS -->
+    <section id="produits" class="container py-5">
+      <h2 class="text-center mb-4">Nos Produits</h2>
+
+      <div class="row g-4">
+        <!-- Produit 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card">
+            <img src="Noir.jpg" class="card-img-top" />
+            <div class="card-body"><span class="Accessoires"></span></div>
+            <h5 class="card-title">Sac de luxe</h5>
+            <!-- Étoiles de notation -->
+            <div class="card-stars" aria-label="Note : 4 étoiles sur 5">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star"></i>
+            </div>
+            <div class="card-footer-produit">
+              <span class="card-prix">249 €</span>
+              <p class="card-text">Des sacs de luxe de tres bon qualité.</p>
+              <a href="#" class="btn btn-dark w-100">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card">
+            <img src="vert.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Sac a main 2</h5>
+              <div class="card-stars" aria-label="Note : 5 étoiles sur 5">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <span class="card-prix">139 €</span>
+              <p class="card-text">
+                Votre sacs devient la signature qui change tout avec classe.
+              </p>
+              <a href="#" class="btn btn-dark w-100">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card">
+            <img src="Marron.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Sac a main 3</h5>
+              <div class="card-stars" aria-label="Note : 4 étoiles sur 5">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-half"></i>
+              </div>
+              <span class="card-prix">74 €</span>
+              <p class="card-text">La qualité avant tout.</p>
+              <a href="#" class="btn btn-dark w-100">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card">
+            <img src="Blanc.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Sac a main 4</h5>
+              <div class="card-stars" aria-label="Note : 4 étoiles sur 5">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star"></i>
+              </div>
+              <span class="card-prix">89 €</span>
+              <p class="card-text">
+                A chacun ses gouts. <br />
+                A chacun ses envie <br />
+                C'est ce qui fait notre particularité
+              </p>
+              <a href="#" class="btn btn-dark w-100">Acheter maintenant</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-avantages">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-12 col-md-4">
+            <div class="avantage-item">
+              <i class="bi bi-truck avantage-icon"></i>
+              <h4 class="avantage-titre">Livraison offerte</h4>
+              <p class="avantage-desc">
+                Dès 80 € d'achat, livré en 48h partout en France.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="avantage-item">
+              <i class="bi bi-arrow-repeat avantage-icon"></i>
+              <h4 class="avantage-titre">Retours 30 jours</h4>
+              <p class="avantage-desc">
+                Satisfait ou remboursé, sans question posée.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="avantage-item">
+              <i class="bi bi-shield-check avantage-icon"></i>
+              <h4 class="avantage-titre">Paiement sécurisé</h4>
+              <p class="avantage-desc">
+                Données chiffrées SSL, plusieurs moyens de paiement.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="container">
+        <div class="row g-5 footer-top">
+          <div class="col-12 col-md-4">
+            <p class="footer-brand">✦ Maison Dorée</p>
+            <p class="footer-text">
+              Une boutique en ligne pensée pour ceux qui cherchent des objets de
+              qualité, durables et esthétiques. Livraison rapide, service client
+              dédié.
+            </p>
+          </div>
+
+          <div class="col-6 col-md-2 offset-md-2">
+            <h5 class="footer-heading">Navigation</h5>
+            <ul class="footer-list">
+              <li><a href="#accueil">Accueil</a></li>
+              <li><a href="#produits">Produits</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-4">
+            <h5 class="footer-heading">Contact</h5>
+            <ul class="footer-list">
+              <li>
+                <i class="bi bi-envelope me-2"></i
+                ><a href="mailto:email@boutique.com">email@boutique.com</a>
+              </li>
+              <li><i class="bi bi-telephone me-2"></i>+33 1 23 45 67 89</li>
+              <li><i class="bi bi-geo-alt me-2"></i>Paris, France</li>
+            </ul>
+            <div class="footer-socials mt-3">
+              <a href="#" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" aria-label="Pinterest"
+                ><i class="bi bi-pinterest"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <p class="footer-copy text-center">
+          © 2026 Maison Dorée · Tous droits réservés ·
+          <a href="#">Mentions légales</a> · <a href="#">CGV</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
